@@ -1,0 +1,148 @@
+[
+    {
+        "model": "pizzas.pizza",
+        "pk": 1,
+        "fields": {
+            "name": "🍕 Reine",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🍖 jambon",
+                "🍄 champignons"
+            ],
+            "image_url": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=80"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 2,
+        "fields": {
+            "name": "🍕 Margherita",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🌿 basilic"
+            ],
+            "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 3,
+        "fields": {
+            "name": "🍕 Pepperoni",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🌶️ pepperoni"
+            ],
+            "image_url": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 4,
+        "fields": {
+            "name": "🍕 Végétarienne",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🫑 poivrons",
+                "🫒 olives",
+                "🍄 champignons"
+            ],
+            "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 5,
+        "fields": {
+            "name": "🍕 4 Fromages",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🧀 gorgonzola",
+                "🧀 chèvre",
+                "🧀 emmental"
+            ],
+            "image_url": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRaWvN8cGG5DNVvEx5bf-uUQiflxPPq3pcXcTeZOdMkW1qMdIMokMqCO5Hjpr7mzycV2qFuWEqmtb7JejU"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 6,
+        "fields": {
+            "name": "🍕 Calzone",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🍖 jambon",
+                "🍄 champignons",
+                "🥚 œuf"
+            ],
+            "image_url": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS1p1waILWdBLMu4WGsgKuPAVcr15IA58jvw7rVwyg9AEutfGphjIDBV0suEaM3ViqIhYfpSNQpdU_WY2Y"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 7,
+        "fields": {
+            "name": "🍕 Chèvre Miel",
+            "ingredients": [
+                "🥛 crème fraîche",
+                "🧀 mozzarella",
+                "🧀 chèvre",
+                "🍯 miel"
+            ],
+            "image_url": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSLXyT8VwFaYS6J6ohN8kJFYuZFYNudG4XdiENikqpV9KI3fv6txykdJ5zDDT4cnEeOzx7wc4I4iCySn-Q"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 8,
+        "fields": {
+            "name": "🍕 Orientale",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🌶️ merguez",
+                "🫑 poivrons",
+                "🧅 oignons",
+                "🫒 olives"
+            ],
+            "image_url": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTpuO8GCRG3ntNyLK9ukjzYzKU-Mnh5R_v2eninE6WtwGcfmZeici_jiggX48vX6Iu3fo2Bbuam7jvDVUM"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 9,
+        "fields": {
+            "name": "🍕 Savoyarde",
+            "ingredients": [
+                "🥛 crème fraîche",
+                "🧀 mozzarella",
+                "🥔 pommes de terre",
+                "🥓 lardons",
+                "🧀 reblochon",
+                "🧅 oignons"
+            ],
+            "image_url": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSqO7PVAc7G1RpSyjy2K27b5BvJJywantLa76YsVF1WXre0TmB-yRUN32621l8N9a0M4jukcZyUYmqnpjY"
+        }
+    },
+    {
+        "model": "pizzas.pizza",
+        "pk": 10,
+        "fields": {
+            "name": "🍕 Diavola",
+            "ingredients": [
+                "🍅 tomate",
+                "🧀 mozzarella",
+                "🌶️ chorizo",
+                "🌶️ piment",
+                "🫒 olives"
+            ],
+            "image_url": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQRsmI827MkI-wUsSskUqVZy9VWkQQ_mBr6r7Q1_5pGrm4Y4fIYRbZZikLC51WHaV53sEos6bN5Fq-bRiU"
+        }
+    }
+]
